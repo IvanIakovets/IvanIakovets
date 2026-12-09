@@ -1,16 +1,18 @@
-## Hi there 👋
+# Привет, я Иван 👋
 
-<!--
-**IvanIakovets/IvanIakovets** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Backend Developer (Junior)** с опытом управления бэкенд-командами в финтехе. Ищу удалённую работу на 4 часа в день (part-time).
 
-Here are some ideas to get you started:
+## 🛠 Стек
+- **Язык:** Java 21
+- **Фреймворки:** Spring Boot, Spring Data JPA, Hibernate
+- **БД:** PostgreSQL, H2
+- **Инструменты:** Docker, Git, Maven, Kafka, REST API
+- **Тестирование:** JUnit 5, Mockito, AssertJ
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Проекты
+- **[ShareIt](https://github.com/IvanIakovets/java-shareit)** — REST API для аренды вещей (multi-module: gateway + server, Spring Boot, PostgreSQL, Docker, тесты, Postman).
+- **[Filmorate](https://github.com/IvanIakovets/java-filmorate)** — REST API для фильмов и пользователей (Spring JDBC, H2, Docker, кастомные валидаторы, тесты).
+
+## 📫 Связаться
+- Email: yakovets.id@gmail.com
+- Telegram: @yakovet
