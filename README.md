@@ -10,6 +10,7 @@
 - **Тестирование:** JUnit 5, Mockito, AssertJ
 
 ## 📌 Проекты
+- **[MiniBank](https://github.com/IvanIakovets/minibank)** — микросервисное приложение для управления счетами (Spring Boot, Spring Cloud Gateway, Keycloak, PostgreSQL, Docker, CI/CD, Blue-Green Deployment).
 - **[ShareIt](https://github.com/IvanIakovets/java-shareit)** — REST API для аренды вещей (multi-module: gateway + server, Spring Boot, PostgreSQL, Docker, тесты, Postman).
 - **[Filmorate](https://github.com/IvanIakovets/java-filmorate)** — REST API для фильмов и пользователей (Spring JDBC, H2, Docker, кастомные валидаторы, тесты).
 
